@@ -1,6 +1,6 @@
 # Numerical Methods in MATLAB
 
-Selected coursework from the Numerical Methods course of my Telecommunications Engineering degree at Pompeu Fabra University (UPF).
+Selected coursework from the Numerical Methods course.
 
 ## One-dimensional heat equation
 
