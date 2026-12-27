@@ -40,4 +40,4 @@ Open `heat_equation.m` in MATLAB and run the script.
 
 ## Academic context
 
-This repository preserves the original selected academic implementation; the source code has not been modified. It is an educational numerical simulation, not a fully validated engineering model.
+It is an educational numerical simulation, not a fully validated engineering model.
